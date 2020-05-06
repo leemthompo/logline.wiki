@@ -2,7 +2,7 @@
 
 ## Software Docs 
 
-We help you draft and edit your docs, to produce clear, readable companions to your software. Docs are the bridge between your code and the people who have to use that code. We help you complete your thoughts, make the implicit explicit and illuminate the murky corners of your programs. 
+We help you draft and edit your docs, to produce clear, readable companions to your software. Docs are the bridge between your code and the people who have to use your code. We help you complete your thoughts, make the implicit explicit and illuminate the murky corners of your programs. 
 
 
 ## Scientific Docs 
