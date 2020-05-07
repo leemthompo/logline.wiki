@@ -7,7 +7,7 @@ We help you draft and edit your docs, to produce clear, readable companions to y
 
 ## Scientific Docs 
 
-We work with scientists in various stages of their workflow and project maturity. We help teams plan, record and document project roadmaps, critical meetings and prepare feasibility studies. 
+We work with scientists at various points in their workflow and project maturity. We help teams plan, record and document project roadmaps, critical meetings and prepare feasibility studies. 
 
 ## Business Docs
 
